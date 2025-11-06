@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2</title>
+    <style>
+        div {
+  height: 150px;
+  width: 150px;
+  border: 2px solid black;
+  margin: 5px;
+}
+
+/* static position */
+/* The position of the box dosen't change */
+
+.box1 {
+  background-color: #fc466b;
+  position: static;
+  top: 100px;
+  left: 100px;
+}
+
+/* relative position
+The position of the box can be changed in any direction from top left corner of the div */
+
+.box2 {
+  background-color: yellow;
+  position: relative;
+  top: 70px;
+  left: 200px;
+}
+
+/* absolute position */
+
+.box3 {
+  background-color: blueviolet;
+  position: absolute;
+  bottom: 100px;
+  right: 100px;
+}
+
+/* fixed position */
+
+.box4 {
+  background-color: brown;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="box1">This is box 1</div>
+    <div class="box2">This is box 2</div>
+    <div class="box3">This is box 3</div>
+    <div class="box4">This is box 4</div>
+</body>
+</html>
